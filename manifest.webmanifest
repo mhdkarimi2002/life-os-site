@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Life OS",
   "short_name": "Life OS",
-  "description": "Life OS deployment check",
+  "description": "A private workspace for tasks, goals and finances",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

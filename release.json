@@ -1,0 +1,13 @@
+{
+  "source": "13f62339caa90ec01875e49d16c5bdc2d77319df",
+  "bytes": 427582,
+  "files": {
+    "assets/index-CJnGWdIR.css": "7485e5e6d7092de175944942e65646be8fe506e6e98b2b9bd0a4daba1a758026",
+    "assets/index-Cqk7qJUm.js": "3b1aea4571b0a32310e442530d688bae352505d00d9ab5ddd282c54fe243a1d7",
+    "icon-192.png": "46c7170445a41911bb820e9b48a6a99665c9e077769eca6bdff903610a05f44f",
+    "icon-512.png": "0f47963d4c56087d0002d83b93b84d2c489342bf6848efa4c3912967e641da92",
+    "index.html": "05b33cb6c6cc2a6904748ebb1eb8e715b385f69c40bcdca5708745b25746630e",
+    "manifest.webmanifest": "614ff97a64984607fb791b1feac02d68fe556f2463db04972e360e0f238151b5",
+    "sw.js": "41981ff149294e082b6a10bfca06f771aa547a5e2290f47471c2f0d1b9116e4f"
+  }
+}
