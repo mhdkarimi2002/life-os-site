@@ -1,14 +1,16 @@
 {
-  "source": "9f52a1ba9a2685a701d4de7cfedaf1b261423bd2",
-  "bytes": 501096,
+  "source": "8213a1f074b00dcf58cffc7f13710cd97d337d81",
+  "bytes": 1812679,
   "files": {
-    "assets/index-CrBhs2en.js": "30c02fb44aa312957e4815727ccb9d9ac187f1b65c5cf165ace01dfef36df4fb",
-    "assets/index-NsrSLK33.css": "4eb04276c8d1090710019e27245ccf14e9ceb8f29f3bbf7b1c8cd4f38e6c280e",
+    "assets/index-Bs_OAXn6.js": "02edf3cb1b089ae236d05f3a4ffc51a5a02b554178fc9453b132f3c0b17e9b73",
+    "assets/index-BtsS8r18.css": "1a795b7f1153d3ca16f65202023a3cfee351b205e3906eac039e9eb075cac3c9",
     "assets/manrope-B6Sd7_ZV.woff2": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
     "assets/momentum-CxhftgUk.webp": "fcebea1d272bf27d30c4207d0773308e878859d1136a70d67c8c46ccce7cd0f1",
+    "assets/notes-page-BEznRqiN.css": "dbe1137c33bd9830b41d20ab1f1c02e1a9a6ff6b90d04219047f395808840426",
+    "assets/notes-page-BwKqYAwb.js": "45085668fe58fd9dba8a55cf1d0e6d2e65a48966c7f70ef4c982cedccd4a5464",
     "icon-192.png": "98f714bcfa50cf5e622c60d5b78ec75b982bfddf9e6900564d87bd75cc11e8c1",
     "icon-512.png": "f5b327f6f23b17bedf54ef501f4da3e3525aac023ff31941a827210fac18a94d",
-    "index.html": "a6053a676497f09ef8688bade7b9a7fcd216acb8c27cd64dd29aa6dd7e0133a8",
+    "index.html": "df87ccf12a7d5429f6391923bf5d854b3f196820eb5d0d69ac06bb85f87da04b",
     "manifest.webmanifest": "9e9a5aceac8939d44fa78738262418240f1bc3355a82527e53af791ab445e49a",
     "manrope-OFL.txt": "638bcd49dc65d44e9b7c427147ace7929dce7f1b51ea36c841c00c1fd500df21",
     "sw.js": "41981ff149294e082b6a10bfca06f771aa547a5e2290f47471c2f0d1b9116e4f"
