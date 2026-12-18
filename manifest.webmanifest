@@ -2,12 +2,12 @@
   "id": "./",
   "name": "Life OS",
   "short_name": "Life OS",
-  "description": "A private workspace for tasks, goals and finances",
+  "description": "A private workspace for tasks, goals, notes, and finances",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f7fc",
-  "theme_color": "#f7f7fc",
+  "background_color": "#f3f5ef",
+  "theme_color": "#f3f5ef",
   "icons": [
     { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
